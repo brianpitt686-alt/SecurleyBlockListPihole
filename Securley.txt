@@ -1,0 +1,16 @@
+# Securly domains
+securly.com
+www.securly.com
+api.securly.com
+auth.securly.com
+gateway.securly.com
+cdn.securly.com
+useast-cloudview.securly.com
+uswest-cloudview.securly.com
+cloudview.securly.com
+log-ingress.securly.com
+events.securly.com
+monitoring.securly.com
+securly.link
+tipline.securly.com
+h.securly.com
